@@ -213,3 +213,5 @@ loadTasks().then((loaded) => {
 });
 //push練習
 //push練習
+//push練習
+//push練習2S
